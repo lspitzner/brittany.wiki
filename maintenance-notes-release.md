@@ -40,6 +40,7 @@ This assumes that we still do the upload manually, not via CI.
 
 - Send announcement to haskellcafe@haskell.org, reddit/r/haskell.
 - Update stackage build-contraints.yaml as necessary.
+- Update the brittany backend running on `hexagoxel.de/brittany`.
 
 ## For a pure x-revision (less restrictive upper bound)
 
